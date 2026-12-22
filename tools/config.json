@@ -1,0 +1,33 @@
+{
+ "n": 3871,
+ "name": "Accessible Study Planner",
+ "function": "planner of accessible study adaptations with steps, estimated costs and priorities",
+ "palette": "#c4b5fd",
+ "layout": "orbit",
+ "port": 38710,
+ "defaults": [
+  28.0,
+  8.0,
+  150.0,
+  5.0
+ ],
+ "result": [
+  4200.0,
+  3.5,
+  17.86,
+  56.0
+ ],
+ "inputs": [
+  "Adaptation steps planned",
+  "Weeks available",
+  "Estimated cost per step",
+  "Priority steps first"
+ ],
+ "outputs": [
+  "Total estimated cost",
+  "Steps per week",
+  "Priority share (%)",
+  "Days in the plan"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"12\" y=\"34\" width=\"96\" height=\"52\" rx=\"8\" fill=\"none\" stroke=\"#c4b5fd\" stroke-width=\"7\"/><path d=\"M26 34 V86 M40 34 V86 M54 34 V86 M68 34 V86 M82 34 V86 M96 34 V86\" stroke=\"#c4b5fd\" stroke-width=\"4\"/><rect x=\"54\" y=\"34\" width=\"14\" height=\"52\" fill=\"#c4b5fd\" opacity=\".85\"/></svg>"
+}
