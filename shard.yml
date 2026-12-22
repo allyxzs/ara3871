@@ -1,0 +1,10 @@
+name: ara3871
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Accessible Study Planner — planner of accessible study adaptations with steps, estimated costs and priorities (ARA 3871, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3871:
+    main: src/main.cr
